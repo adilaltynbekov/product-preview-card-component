@@ -1,0 +1,122 @@
+:root {
+  /* Primary */
+
+  --Green-500: hsl(158, 36%, 37%);
+  --Green-700: hsl(158, 42%, 18%);
+
+  /* Neutral */
+
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  background-color: var(--Cream);
+  min-height: 100vh;
+  padding: 3rem 0;
+}
+
+.product-card {
+  max-width: 90%;
+  margin: 0 auto;
+  background-color: var(--White);
+  border-radius: 11px;
+  overflow: hidden;
+}
+
+.product-card__container {
+  display: grid;
+}
+
+.product-card__image-container {
+}
+
+.product-card__image {
+  width: 100%;
+}
+
+.product-card__content {
+  padding: 2rem;
+}
+
+.product-card__tag {
+  display: inline-block;
+  text-transform: uppercase;
+  font-family: "Montserrat", sans-serif;
+  color: var(--Grey);
+  font-size: 0.875rem;
+  letter-spacing: 3px;
+  margin-bottom: 1.5rem;
+}
+
+.product-card__title {
+  font-family: "Fraunces", serif;
+  color: var(--Black);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 1.5rem;
+}
+
+.product-card__description {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.875rem;
+  color: var(--Grey);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+
+.product-card__price-container {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.product-card__current-price {
+  font-family: "Fraunces", serif;
+  color: var(--Green-500);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.product-card__previous-price {
+  font-family: "Montserrat", sans-serif;
+  color: var(--Grey);
+  font-size: 0.875rem;
+  text-decoration: line-through;
+}
+
+.product-card__footer {
+}
+
+.product-card__cta-btn:link,
+.product-card__cta-btn:visited {
+  font-family: "Montserrat", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  background-color: var(--Green-500);
+  color: var(--White);
+  font-size: 0.875rem;
+  font-weight: 500;
+  width: 100%;
+  padding: 1rem 0;
+  border-radius: 7px;
+  transition: all 0.3s;
+}
+
+.product-card__cta-btn:hover,
+.product-card__cta-btn:active {
+  background-color: var(--Green-700);
+}
